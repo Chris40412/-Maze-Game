@@ -1,0 +1,1 @@
+To play, just copy and paste the Program.cs file into Visual Code Studio and basically full screen the terminal. You can move with WASD and interact with objects/tiles by moving into them. Type "level select" to enter the level select menu and select one of the four levels.
