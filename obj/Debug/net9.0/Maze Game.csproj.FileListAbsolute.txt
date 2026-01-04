@@ -1,0 +1,15 @@
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\bin\Debug\net9.0\Maze Game.exe
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\bin\Debug\net9.0\Maze Game.deps.json
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\bin\Debug\net9.0\Maze Game.runtimeconfig.json
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\bin\Debug\net9.0\Maze Game.dll
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\bin\Debug\net9.0\Maze Game.pdb
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\obj\Debug\net9.0\Maze Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\obj\Debug\net9.0\Maze Game.AssemblyInfoInputs.cache
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\obj\Debug\net9.0\Maze Game.AssemblyInfo.cs
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\obj\Debug\net9.0\Maze Game.csproj.CoreCompileInputs.cache
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\obj\Debug\net9.0\Maze Game.sourcelink.json
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\obj\Debug\net9.0\Maze Game.dll
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\obj\Debug\net9.0\refint\Maze Game.dll
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\obj\Debug\net9.0\Maze Game.pdb
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\obj\Debug\net9.0\Maze Game.genruntimeconfig.cache
+C:\Users\leand\OneDrive\Desktop\Coding\CsharpProjects\Games\Maze Game\obj\Debug\net9.0\ref\Maze Game.dll
